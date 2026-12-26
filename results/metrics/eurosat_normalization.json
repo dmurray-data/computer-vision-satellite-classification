@@ -1,0 +1,35 @@
+{
+    "seed": 42,
+    "dataset": "EuroSAT RGB",
+    "split_proportions": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "normalization": {
+        "mean": [
+            0.3439007467932198,
+            0.37995412567515396,
+            0.40754934092415773
+        ],
+        "std": [
+            0.20242460536699797,
+            0.13668293748114527,
+            0.11540833375611878
+        ]
+    },
+    "normalization_source": "training_only",
+    "num_classes": 10,
+    "class_names": [
+        "AnnualCrop",
+        "Forest",
+        "HerbaceousVegetation",
+        "Highway",
+        "Industrial",
+        "Pasture",
+        "PermanentCrop",
+        "Residential",
+        "River",
+        "SeaLake"
+    ]
+}
