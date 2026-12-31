@@ -1,0 +1,39 @@
+{
+    "model_name": "eurosat_simple_cnn_v1",
+    "architecture": "EuroSATSimpleCNN",
+    "input": {
+        "channels": 3,
+        "height": 64,
+        "width": 64,
+        "dtype": "float32"
+    },
+    "feature_extractor": {
+        "conv_channels": [
+            32,
+            64,
+            128
+        ],
+        "kernel_size": 3,
+        "padding": 1,
+        "activation": "ReLU",
+        "pool_type": "MaxPool2d",
+        "pool_kernel_size": 2
+    },
+    "classification_head": {
+        "global_pooling": "AdaptiveAvgPool2d",
+        "global_pool_output": [
+            1,
+            1
+        ],
+        "input_features": 128,
+        "num_classes": 10,
+        "output": "raw_logits"
+    },
+    "regularization": {
+        "batch_normalization": false,
+        "dropout": false
+    },
+    "initialization_seed": 42,
+    "trainable_parameters": 94538,
+    "training_status": "untrained"
+}
